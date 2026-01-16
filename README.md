@@ -4,6 +4,12 @@ SmartDataCleaner v2.0.0 is a powerful Python desktop application for **automatic
 This repository contains the **full source code**, allowing you to customize data cleaning logic, column normalization, UI behavior, and export formats for analytics, research, or machine learning workflows.
 
 ------------------------------------------------------------
+🌟 SCREENSHOT
+------------------------------------------------------------
+
+<img alt="FileScope Main Interface" src="https://github.com/rogers-cyber/SmartDataCleaner/blob/main/SmartDataCleaner%20Live.jpg" />
+
+------------------------------------------------------------
 🌟 FEATURES
 ------------------------------------------------------------
 
@@ -137,3 +143,4 @@ Website: https://matetools.gumroad.com
 Distributed as commercial source code.  
 You may use it for personal or commercial projects.  
 Redistribution, resale, or rebranding as a competing product is not allowed.
+
